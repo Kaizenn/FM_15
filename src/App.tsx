@@ -1,9 +1,11 @@
-import QuizzApp from './components/QuizzApp'
+import Card from './components/Card.tsx'
 
 function App() {
   return (
     <>
-      <QuizzApp />
+      <main className="flex h-screen items-center justify-center bg-[var(--bg)] p-[var(--spacing-300)] text-[var(--fg)]">
+        <Card />
+      </main>
     </>
   )
 }
