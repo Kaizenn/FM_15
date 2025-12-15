@@ -4,6 +4,6 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/FM_XX/',
+  base: '/FM_15/',
   plugins: [react(), tailwindcss()],
 })
